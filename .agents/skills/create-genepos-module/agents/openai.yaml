@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create GenePOS Module"
+  short_description: "Build GenePOS modules, widgets, and POS integrations"
+  default_prompt: "Use $create-genepos-module to create or extend a GenePOS module. Load the widget instructions for dashboard widgets and references/pos-lifecycle.md for POS/cart work."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GenePOS Theming"
+  short_description: "Build theme-aware GenePOS UI components"
+  default_prompt: "Use $genepos-theming to build a GenePOS component that follows every supported theme."

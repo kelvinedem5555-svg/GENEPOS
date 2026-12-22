@@ -1,0 +1,1 @@
+const s=function(n,g="GenePOS"){return nsLanguage.getEntries(g)&&nsLanguage.getEntries(g)[n]||n},e=function(n,g){return nsLanguage.getEntries(g)&&nsLanguage.getEntries(g)[n]||n};export{s as _,e as a};
